@@ -1,0 +1,50 @@
+state,state_code,employment,annual_mean_wage
+California,CA,39310,156000.0
+Texas,TX,25860,119710.0
+New York,NY,23970,137690.0
+Pennsylvania,PA,13810,110810.0
+North Carolina,NC,11430,121270.0
+Illinois,IL,10520,117870.0
+Florida,FL,10240,119150.0
+Washington,WA,9600,158040.0
+Massachusetts,MA,9420,136460.0
+Georgia,GA,9260,115940.0
+Virginia,VA,8920,134590.0
+Michigan,MI,7360,105890.0
+New Jersey,NJ,6430,138590.0
+Colorado,CO,6280,126800.0
+Ohio,OH,6100,107160.0
+Missouri,MO,4730,100880.0
+Arizona,AZ,4560,111950.0
+Wisconsin,WI,4370,116600.0
+Utah,UT,4360,114880.0
+Minnesota,MN,4020,126290.0
+South Carolina,SC,3750,102830.0
+Indiana,IN,3580,98340.0
+Maryland,MD,3340,144080.0
+Tennessee,TN,2790,105200.0
+Iowa,IA,2300,98100.0
+Oregon,OR,2140,131300.0
+Nebraska,NE,1980,98980.0
+Oklahoma,OK,1900,94950.0
+Connecticut,CT,1760,129850.0
+Alabama,AL,1740,105180.0
+Nevada,NV,1680,108340.0
+Kentucky,KY,1540,100840.0
+Idaho,ID,1350,110220.0
+Louisiana,LA,1300,88480.0
+Maine,ME,1210,97500.0
+Rhode Island,RI,1160,111260.0
+New Hampshire,NH,1100,109880.0
+Delaware,DE,770,
+New Mexico,NM,560,94160.0
+Arkansas,AR,530,116320.0
+Kansas,KS,490,105080.0
+Mississippi,MS,440,79290.0
+West Virginia,WV,390,90730.0
+Hawaii,HI,300,118940.0
+Alaska,AK,230,89810.0
+South Dakota,SD,220,102450.0
+Montana,MT,220,108170.0
+North Dakota,ND,210,87570.0
+Vermont,VT,200,123640.0

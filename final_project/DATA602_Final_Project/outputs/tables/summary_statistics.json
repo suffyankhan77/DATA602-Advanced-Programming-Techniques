@@ -1,0 +1,25 @@
+{
+  "data_source": "BLS OEWS May 2025 state-level estimates",
+  "occupation_code": "15-2051",
+  "geographic_scope": "50 US states only; excludes DC and territories",
+  "states_with_occupation_records": 49,
+  "states_with_published_annual_mean_wage": 48,
+  "states_with_published_employment": 49,
+  "mean_of_state_annual_mean_wages": 113084.58,
+  "median_of_state_annual_mean_wages": 110515.0,
+  "minimum_state_annual_mean_wage": 79290.0,
+  "minimum_wage_state": "Mississippi",
+  "maximum_state_annual_mean_wage": 158040.0,
+  "maximum_wage_state": "Washington",
+  "sample_standard_deviation_of_state_annual_mean_wages": 17438.31,
+  "complete_pairs_for_correlation": 48,
+  "pearson_correlation_employment_vs_wage": 0.568097,
+  "spearman_correlation_employment_vs_wage": 0.575515,
+  "missing_occupation_states": [
+    "WY"
+  ],
+  "suppressed_or_missing_wage_states": [
+    "Delaware"
+  ],
+  "notes": "Published state-level occupational estimates, not individual wages, job vacancies, or causal effects."
+}

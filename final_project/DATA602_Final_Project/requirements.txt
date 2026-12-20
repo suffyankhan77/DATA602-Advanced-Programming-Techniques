@@ -1,0 +1,9 @@
+# Dependencies for the  DATA 602 Jupyter notebook.
+# Python 3.13 environment was used for the local run.
+# The report/PPTX are deliverables, not built by notebook scripts.
+pandas>=2.2.3
+numpy>=2.1
+matplotlib>=3.9
+openpyxl>=3.1
+ipykernel>=6.29
+IPython>=8.28
