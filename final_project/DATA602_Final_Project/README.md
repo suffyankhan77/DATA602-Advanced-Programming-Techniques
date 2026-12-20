@@ -41,7 +41,7 @@ DATA602_Final_Project/
 │   └── DATA602_Final_Project_Report.pdf
 └── presentation/                 
     ├── DATA602_Final_Project_Presentation.pptx
-    └── [recorded presentation file when completed]
+    └── DATA602_Final_Project_Recording.mp4
 ```
 
 
